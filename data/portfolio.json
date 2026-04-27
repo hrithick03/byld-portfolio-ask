@@ -1,0 +1,178 @@
+{
+  "client": {
+    "name": "Arjun Mehta",
+    "client_id": "HNI-2024-00142",
+    "risk_profile": "Moderate-Aggressive",
+    "base_currency": "INR"
+  },
+  "holdings": [
+    {
+      "ticker": "RELIANCE",
+      "exchange": "NSE",
+      "name": "Reliance Industries Ltd",
+      "asset_class": "equity",
+      "sector": "Energy & Petrochemicals",
+      "quantity": 150,
+      "avg_cost": 2450.00,
+      "current_price": 2891.50,
+      "currency": "INR"
+    },
+    {
+      "ticker": "HDFCBANK",
+      "exchange": "NSE",
+      "name": "HDFC Bank Ltd",
+      "asset_class": "equity",
+      "sector": "Banking & Financial Services",
+      "quantity": 200,
+      "avg_cost": 1580.00,
+      "current_price": 1712.30,
+      "currency": "INR"
+    },
+    {
+      "ticker": "INFY",
+      "exchange": "NSE",
+      "name": "Infosys Ltd",
+      "asset_class": "equity",
+      "sector": "Information Technology",
+      "quantity": 180,
+      "avg_cost": 1420.00,
+      "current_price": 1538.75,
+      "currency": "INR"
+    },
+    {
+      "ticker": "TCS",
+      "exchange": "NSE",
+      "name": "Tata Consultancy Services Ltd",
+      "asset_class": "equity",
+      "sector": "Information Technology",
+      "quantity": 80,
+      "avg_cost": 3600.00,
+      "current_price": 3812.20,
+      "currency": "INR"
+    },
+    {
+      "ticker": "WIPRO",
+      "exchange": "NSE",
+      "name": "Wipro Ltd",
+      "asset_class": "equity",
+      "sector": "Information Technology",
+      "quantity": 350,
+      "avg_cost": 430.00,
+      "current_price": 462.85,
+      "currency": "INR"
+    },
+    {
+      "ticker": "TATAPOWER",
+      "exchange": "NSE",
+      "name": "Tata Power Company Ltd",
+      "asset_class": "equity",
+      "sector": "Power & Utilities",
+      "quantity": 500,
+      "avg_cost": 380.00,
+      "current_price": 418.60,
+      "currency": "INR"
+    },
+    {
+      "ticker": "IRFC",
+      "exchange": "NSE",
+      "name": "Indian Railway Finance Corporation Ltd",
+      "asset_class": "equity",
+      "sector": "Government / PSU",
+      "quantity": 800,
+      "avg_cost": 155.00,
+      "current_price": 172.40,
+      "currency": "INR"
+    },
+    {
+      "ticker": "ZOMATO",
+      "exchange": "NSE",
+      "name": "Zomato Ltd",
+      "asset_class": "equity",
+      "sector": "Consumer Internet",
+      "quantity": 600,
+      "avg_cost": 148.00,
+      "current_price": 224.15,
+      "currency": "INR"
+    },
+    {
+      "ticker": "SBIN",
+      "exchange": "NSE",
+      "name": "State Bank of India",
+      "asset_class": "equity",
+      "sector": "Banking & Financial Services",
+      "quantity": 250,
+      "avg_cost": 620.00,
+      "current_price": 798.45,
+      "currency": "INR"
+    },
+    {
+      "ticker": "ONGC",
+      "exchange": "NSE",
+      "name": "Oil and Natural Gas Corporation Ltd",
+      "asset_class": "equity",
+      "sector": "Energy & Petrochemicals",
+      "quantity": 400,
+      "avg_cost": 198.00,
+      "current_price": 243.60,
+      "currency": "INR"
+    },
+    {
+      "ticker": "BHARTIARTL",
+      "exchange": "NSE",
+      "name": "Bharti Airtel Ltd",
+      "asset_class": "equity",
+      "sector": "Telecom",
+      "quantity": 120,
+      "avg_cost": 1050.00,
+      "current_price": 1389.70,
+      "currency": "INR"
+    },
+    {
+      "ticker": "NIFTYBEES",
+      "exchange": "NSE",
+      "name": "Nippon India ETF Nifty BeES",
+      "asset_class": "etf",
+      "sector": "Diversified (Index ETF)",
+      "quantity": 500,
+      "avg_cost": 215.00,
+      "current_price": 248.90,
+      "currency": "INR"
+    },
+    {
+      "ticker": "MIARAE_LC",
+      "exchange": "BSE",
+      "name": "Mirae Asset Large Cap Fund - Direct Growth",
+      "asset_class": "mutual_fund",
+      "sector": "Diversified Large Cap MF",
+      "quantity": 1200,
+      "avg_cost": 82.50,
+      "current_price": 98.72,
+      "currency": "INR",
+      "note": "Units; NAV-based pricing"
+    },
+    {
+      "ticker": "SGB_2028",
+      "exchange": "BSE",
+      "name": "Sovereign Gold Bond 2024-25 Series IV (Maturing 2028)",
+      "asset_class": "bond",
+      "sector": "Sovereign / Gold",
+      "quantity": 50,
+      "avg_cost": 6250.00,
+      "current_price": 7840.00,
+      "currency": "INR",
+      "note": "1 unit = 1 gram gold; interest 2.5% p.a. paid semi-annually"
+    },
+    {
+      "ticker": "TATAMOTOR",
+      "exchange": "NSE",
+      "name": "Tata Motors Ltd",
+      "asset_class": "equity",
+      "sector": "Automobiles",
+      "quantity": 200,
+      "avg_cost": 710.00,
+      "current_price": 685.30,
+      "currency": "INR",
+      "note": "Currently at a loss; tests the P&L edge case"
+    }
+  ]
+}

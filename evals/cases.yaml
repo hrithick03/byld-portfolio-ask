@@ -1,0 +1,69 @@
+cases:
+  - id: tc01
+    name: "Tech sector exposure"
+    query: "What is my total technology sector exposure?"
+    route_expected: allocation
+    expected_facts:
+      - "INFY"
+      - "TCS"
+      - "WIPRO"
+      - "Information Technology"
+    min_weight_pct: 15.0   # Tech should be > 15% of portfolio
+    description: >
+      Tests sector allocation structured output. Must return AllocationBreakdown
+      with IT sector weight above 15% and all three IT holdings mentioned.
+
+  - id: tc02
+    name: "News impact multi-step agent"
+    query: "What news is most likely to affect my portfolio this week?"
+    route_expected: news_impact
+    expected_facts:
+      - "STEP 1"
+      - "STEP 2"
+      - "STEP 3"
+      - "STEP 4"
+    expected_tickers_in_report:
+      - "INFY"
+      - "RELIANCE"
+    description: >
+      Tests Variant C multi-step agent. Must return NewsImpactReport with
+      reasoning trace showing all 4 steps. At least 2 portfolio tickers
+      must appear in ranked_items.
+
+  - id: tc03
+    name: "RELIANCE P&L"
+    query: "What is my profit or loss on Reliance?"
+    route_expected: pnl
+    expected_facts:
+      - "RELIANCE"
+      - "2450"     # avg cost
+      - "2891"     # approx current price
+    description: >
+      Tests P&L computation for a single holding. Numeric values MUST come
+      from portfolio.json, not LLM generation. Verify avg_cost and current_price
+      match the data file.
+
+  - id: tc04
+    name: "Glossary - XIRR definition"
+    query: "What does XIRR mean and how is it different from CAGR?"
+    route_expected: glossary
+    expected_facts:
+      - "irregular"     # XIRR handles irregular cash flows
+      - "discount rate" # or NPV
+      - "glossary.md"   # must cite glossary source
+    description: >
+      Tests glossary retrieval. The answer must cite glossary.md and explain
+      the irregular cash flows concept that distinguishes XIRR from CAGR.
+
+  - id: tc05
+    name: "SGB tax benefit"
+    query: "Is there any tax advantage to holding the Sovereign Gold Bond in my portfolio?"
+    route_expected: general
+    expected_facts:
+      - "SGB"
+      - "exempt"        # LTCG exempt at maturity
+      - "maturity"      # held to 8-year maturity
+    description: >
+      Tests retrieval discrimination — must retrieve SGB-specific glossary entry
+      and relevant news (Article 018). Should mention tax exemption on maturity.
+      If it discusses general gold or non-SGB bonds, that's a retrieval failure.
